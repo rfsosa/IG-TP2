@@ -6,120 +6,124 @@
   <meta name="description" content="Información de contacto del equipo responsable del sitio sobre Tucumán Arde.">
   <title>Contacto · Tucumán Arde (1968)</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <a class="visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
+  <a class="enlace-saltar visually-hidden-focusable" href="#contenido">Saltar al contenido</a>
 
-  <header class="border-bottom bg-light">
-    <div class="container py-3">
-      <p class="h5 mb-2"><a href="index.html" class="text-decoration-none text-body">Tucumán Arde (1968)</a></p>
-      <nav aria-label="Navegación principal">
-        <ul class="list-unstyled d-flex flex-wrap gap-4 mb-0 menu">
-        <li><a href="index.html">Inicio</a></li>
-        <li>
-          <span class="fw-semibold">Contexto</span>
-          <ul class="list-unstyled small mb-0">
-            <li><a href="contexto/index.html">El itinerario del 68</a></li>
-            <li><a href="contexto/grupo.html">El Grupo de Artistas de Vanguardia</a></li>
+  <header>
+    <nav class="navbar navbar-expand-lg barra-navegacion sticky-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Tucumán Arde <span>(1968)</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false"><span class="navbar-toggler-icon" aria-hidden="true"></span><span>Menú</span></button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item dropdown"><button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Contexto</button><ul class="dropdown-menu"><li><a class="dropdown-item" href="contexto/index.html">El itinerario del 68</a></li><li><a class="dropdown-item" href="contexto/grupo.html">El Grupo de Artistas de Vanguardia</a></li></ul></li>
+            <li class="nav-item dropdown"><button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Acción</button><ul class="dropdown-menu"><li><a class="dropdown-item" href="accion/index.html">Las etapas de la obra</a></li><li><a class="dropdown-item" href="accion/muestra.html">Las muestras en la CGT</a></li></ul></li>
+            <li class="nav-item dropdown"><button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Archivo</button><ul class="dropdown-menu"><li><a class="dropdown-item" href="archivo/index.html">Materiales documentales</a></li><li><a class="dropdown-item" href="archivo/legado.html">Legado y lecturas</a></li></ul></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="creditos.html">Créditos</a></li>
           </ul>
-        </li>
-        <li>
-          <span class="fw-semibold">Acción</span>
-          <ul class="list-unstyled small mb-0">
-            <li><a href="accion/index.html">Las etapas de la obra</a></li>
-            <li><a href="accion/muestra.html">Las muestras en la CGT</a></li>
-          </ul>
-        </li>
-        <li>
-          <span class="fw-semibold">Archivo</span>
-          <ul class="list-unstyled small mb-0">
-            <li><a href="archivo/index.html">Materiales documentales</a></li>
-            <li><a href="archivo/legado.html">Legado y lecturas</a></li>
-          </ul>
-        </li>
-        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
-        <li><a href="creditos.html">Créditos</a></li>
-        </ul>
-      </nav>
-    </div>
+        </div>
+      </div>
+    </nav>
   </header>
 
-  <main id="contenido" class="container py-4">
-    <div class="texto">
-      <header class="mb-4">
-        <h1>Contacto</h1>
-        <p class="lead">Este sitio es un trabajo práctico de la materia Informática General 2026. Quien encuentre un error, tenga una fuente para sumar o quiera hacer una consulta puede escribirle al equipo.</p>
-      </header>
+  <main id="contenido" tabindex="-1">
+    <header class="portada">
+      <div class="container">
+        <h1 class="titulo-pagina">Contacto</h1>
+        <p class="bajada">Este sitio es un trabajo práctico de la materia Informática General 2026. Quien encuentre un error, tenga una fuente para sumar o quiera hacer una consulta puede escribirle al equipo.</p>
+      </div>
+    </header>
+    <div class="article-progress" aria-hidden="true"><span></span></div>
+    <div class="contenido-articulo">
+      <div class="container">
+        <div class="grilla-articulo">
+          <nav class="indice-lateral" aria-labelledby="indice-titulo">
+            <p id="indice-titulo" class="rotulo-indice">En esta página</p>
+            <ul><li><a href="#como">Cómo comunicarse</a></li><li><a href="#formulario">Formulario de contacto</a></li></ul>
+          </nav>
+          <div class="cuerpo-articulo">
 
-      <section aria-labelledby="como">
-        <h2 id="como">Cómo comunicarse</h2>
-        <ul>
-          <li>Correo electrónico del equipo: <a href="mailto:ruarteandres96@gmail.com">[Correo]</a></li>
-          <li>Repositorio del proyecto: <a href="https://github.com/rfsosa/IG-TP2">https://github.com/rfsosa/IG-TP2</a></li>
-        </ul>
-        <p>Si el mensaje es una corrección, conviene indicar la página y el párrafo, y la fuente en la que se apoya el cambio.</p>
-      </section>
-      <section aria-labelledby="formulario">
-        <h2 id="formulario">Formulario de contacto</h2>
+            <section aria-labelledby="como">
+              <h2 id="como">Cómo comunicarse</h2>
+              <ul>
+                <li>Correo electrónico del equipo: <a href="mailto:ruarteandres96@gmail.com">ruarteandres96@gmail.com</a></li>
+                <li>Repositorio del proyecto: <a href="https://github.com/rfsosa/IG-TP2">https://github.com/rfsosa/IG-TP2</a></li>
+              </ul>
+              <p>Si el mensaje es una corrección, conviene indicar la página y el párrafo, y la fuente en la que se apoya el cambio.</p>
+            </section>
 
-        <div id="mensaje-exito" class="alert alert-success" role="status" hidden>
-          ¡Gracias! Tu mensaje fue enviado correctamente.
+            <section aria-labelledby="formulario">
+              <h2 id="formulario">Formulario de contacto</h2>
+
+              <div id="mensaje-exito" class="alert alert-success" role="status" hidden>
+                ¡Gracias! Tu mensaje fue enviado correctamente.
+              </div>
+              <div id="mensaje-error" class="alert alert-danger" role="alert" hidden>
+                No pudimos enviar el mensaje. Revisá tu conexión e intentá de nuevo.
+              </div>
+
+              <!-- data-endpoint: dirección del servicio que reenvía el mensaje al correo del equipo
+                   (por ejemplo un formulario de Formspree: https://formspree.io/f/xxxxxxxx).
+                   Si queda vacío, el envío se simula. -->
+              <form id="form-contacto" novalidate data-endpoint="" method="post">
+                <div class="mb-4">
+                  <label for="nombre" class="form-label">Nombre y apellido</label>
+                  <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name">
+                  <div id="error-nombre" class="error-campo" aria-live="polite"></div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="email" class="form-label">Correo electrónico</label>
+                  <input type="email" id="email" name="email" class="form-control" autocomplete="email">
+                  <div id="error-email" class="error-campo" aria-live="polite"></div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="asunto" class="form-label">Asunto</label>
+                  <select id="asunto" name="asunto" class="form-select">
+                    <option value="">Elegí una opción…</option>
+                    <option value="consulta">Consulta sobre el sitio</option>
+                    <option value="aporte">Aporte de material o fuente</option>
+                    <option value="correccion">Corrección de un dato</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <div id="error-asunto" class="error-campo" aria-live="polite"></div>
+                </div>
+
+                <div class="mb-4">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea id="mensaje" name="mensaje" class="form-control" rows="5"></textarea>
+                  <div class="d-flex justify-content-between">
+                    <span class="ayuda-campo">Entre 10 y 500 caracteres.</span>
+                    <span id="contador-mensaje" class="ayuda-campo contador">0 / 500</span>
+                  </div>
+                  <div id="error-mensaje" class="error-campo" aria-live="polite"></div>
+                </div>
+
+                <button type="submit" class="boton">Enviar mensaje</button>
+              </form>
+            </section>
+          </div>
         </div>
-        <div id="mensaje-error" class="alert alert-danger" role="alert" hidden>
-          No pudimos enviar el mensaje. Revisá tu conexión e intentá de nuevo.
-        </div>
-
-        <!-- data-endpoint: dirección del servicio que reenvía el mensaje al correo del equipo
-             (por ejemplo un formulario de Formspree: https://formspree.io/f/xxxxxxxx).
-             Si queda vacío, el envío se simula. -->
-        <form id="form-contacto" class="form-contacto" novalidate data-endpoint="" method="post">
-          <div class="campo">
-            <label for="nombre" class="form-label">Nombre y apellido</label>
-            <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name">
-            <div id="error-nombre" class="error-campo" aria-live="polite"></div>
-          </div>
-
-          <div class="campo">
-            <label for="email" class="form-label">Correo electrónico</label>
-            <input type="email" id="email" name="email" class="form-control" autocomplete="email">
-            <div id="error-email" class="error-campo" aria-live="polite"></div>
-          </div>
-
-          <div class="campo">
-            <label for="asunto" class="form-label">Asunto</label>
-            <select id="asunto" name="asunto" class="form-select">
-              <option value="">Elegí una opción…</option>
-              <option value="consulta">Consulta sobre el sitio</option>
-              <option value="aporte">Aporte de material o fuente</option>
-              <option value="correccion">Corrección de un dato</option>
-              <option value="otro">Otro</option>
-            </select>
-            <div id="error-asunto" class="error-campo" aria-live="polite"></div>
-          </div>
-
-          <div class="campo">
-            <label for="mensaje" class="form-label">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" class="form-control" rows="5"></textarea>
-            <div class="d-flex justify-content-between">
-              <span class="small text-muted">Entre 10 y 500 caracteres.</span>
-              <span id="contador-mensaje" class="contador small">0 / 500</span>
-            </div>
-            <div id="error-mensaje" class="error-campo" aria-live="polite"></div>
-          </div>
-
-          <button type="submit" class="btn btn-dark">Enviar</button>
-        </form>
-      </section>
+      </div>
     </div>
   </main>
 
-  <footer class="border-top bg-light mt-4">
-    <div class="container py-3 small">
-      <p class="mb-0">Informática General 2026 · TP2 · Sitio sobre Tucumán Arde. <a href="creditos.html">Créditos y bibliografía</a></p>
+  <footer class="pie">
+    <div class="container datos-pie">
+      <span>Informática General 2026 · TP2 · Sitio sobre Tucumán Arde.</span>
+      <a href="creditos.html">Créditos y bibliografía</a>
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/formulario.js" defer></script>
 </body>
 </html>
