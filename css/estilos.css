@@ -69,6 +69,16 @@ figcaption {
     color: #3B3B3B !important;
 }
 
+.imagen-borde-recto {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    background-color: #F2BE3C;
+    border: 3px solid #0B0B0B;
+    box-shadow: 5px 5px 0 #E43020;
+}
 
 /* ========================================
    TIPOGRAFÍA
@@ -139,7 +149,6 @@ a:hover {
 
 /* ========================================
    FOCO VISIBLE: anillo negro con halo amarillo
-   (se ve sobre papel, amarillo, verde y negro)
    ======================================== */
 
 :focus {
