@@ -68,9 +68,6 @@ function mostrarEpisodio(numero) {
   const marcador = botonesEpisodio[numero];
   eje.scrollLeft = marcador.offsetLeft - eje.clientWidth / 2 + marcador.clientWidth / 2;
 
-  // Actualizamos el texto "Episodio 3 de 8"
-  textoContador.textContent = "Episodio " + (numero + 1) + " de " + episodios.length;
-
   // "Anterior" no sirve en el primero, y "Siguiente" no sirve en el último
   botonAnterior.disabled = (numero === 0);
   botonSiguiente.disabled = (numero === episodios.length - 1);
@@ -90,7 +87,7 @@ function irAlAnterior() {
 }
 
 
-//  UANDO ALGUIEN HACE CLIC
+//  CUANDO ALGUIEN HACE CLIC
 
 // En cada marcador del eje muestra el episodio con su mismo número
 botonesEpisodio.forEach(function (boton, indice) {

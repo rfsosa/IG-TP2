@@ -503,9 +503,20 @@ main:focus {
 
 .datos-pie {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 2rem;
+    flex-direction: column;     /* una línea debajo de la otra */
+    align-items: center;        /* centrado horizontal */
+    text-align: center;
+    gap: 0.25rem;
     font-size: 1rem;
+}
+
+.datos-pie p {
+    margin: 0;
+}
+
+.pie-materia {
+    font-family: "Archivo Black", "Arial Black", system-ui, sans-serif;
+    font-size: 1.25rem;
 }
 
 .datos-pie a,
@@ -860,4 +871,29 @@ main:focus {
     #linea-tiempo .marcador {
         transition: none;
     }
+}
+
+
+/* ========================================
+   IMÁGENES DE ENCABEZADO (una por página)
+   La imagen va de fondo del .portada; las rayas amarilla, naranja y negra
+   de abajo siguen viéndose porque son una sombra interior.
+   ======================================== */
+
+.portada--itinerario { background-image: url("../img/itinerario_header.png"); }
+.portada--artistas-vanguardia { background-image: url("../img/artistas_vanguardia_header.png"); }
+.portada--materiales { background-image: url("../img/materiales_header.png"); }
+.portada--legado { background-image: url("../img/legado_header.png"); }
+.portada--etapas { background-image: url("../img/etapas_header.png"); }
+.portada--muestras { background-image: url("../img/muestras_header.png"); }
+
+.portada--itinerario,
+.portada--artistas-vanguardia,
+.portada--materiales,
+.portada--legado,
+.portada--etapas,
+.portada--muestras {
+    background-size: cover;       /* la imagen cubre todo el encabezado sin deformarse */
+    background-position: center;
+    background-repeat: no-repeat;
 }
